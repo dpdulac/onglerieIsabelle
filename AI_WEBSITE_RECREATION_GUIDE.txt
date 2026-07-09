@@ -1,0 +1,52 @@
+========================================================================
+GUIDE DE RECRÉATION DU SITE WEB "L'ONGLERIE PARIS MONTPARNASSE" POUR IA
+========================================================================
+
+Ce document contient toutes les informations nécessaires pour permettre à une IA de comprendre, maintenir ou recréer le site web de L'Onglerie Paris Montparnasse à partir de zéro.
+
+------------------------------------------------------------------------
+1. ARCHITECTURE ET TECHNOLOGIES
+------------------------------------------------------------------------
+- Langages : HTML5, CSS3 (Vanilla), JavaScript (Vanilla).
+- Aucun framework externe (ni React, ni Tailwind) n'est utilisé afin de garantir une performance maximale et une maintenance simplifiée.
+- Design : Orienté "Premium", épuré, avec des couleurs douces (rose poudré, or, gris foncé), des effets de "glassmorphism", des ombres portées douces, et des animations fluides.
+- Police principale : 'Playfair Display' pour les titres, 'Lato' pour le texte, et 'Great Vibes' pour certaines touches élégantes (titres des créations).
+
+------------------------------------------------------------------------
+2. STRUCTURE DES FICHIERS
+------------------------------------------------------------------------
+- index.html : Page principale "One-Page" contenant le Héro, À Propos, Services, Coffret Éclat, Tarifs, et Contact (Footer).
+- collections.html : Page dédiée aux collections saisonnières (ex: Collection Croisière Été).
+- creations.html : Page de galerie dynamique pour les créations artistiques de la styliste.
+- styles.css : Feuille de style globale unique gérant le design responsive, les variables CSS (couleurs, polices), et les animations.
+- script.js : Logique front-end gérant le menu mobile, le défilement fluide, les animations au défilement (IntersectionObserver), le système de galerie dynamique (calculs de ratio, effets de volet/shutter) et la gestion bilingue (FR/EN).
+- sync_to_documents.sh : Script bash essentiel (voir section 4).
+
+------------------------------------------------------------------------
+3. FONCTIONNALITÉS CLÉS À REPRODUIRE
+------------------------------------------------------------------------
+A. Système Bilingue (FR/EN) :
+   Géré dans `script.js` via un dictionnaire `translations`. Les éléments HTML utilisent l'attribut `data-i18n="cle_de_traduction"`. Le JavaScript boucle sur ces éléments lors du clic sur le bouton de langue et met à jour le `textContent`.
+
+B. Animations "Reveal" :
+   Utilisation de `IntersectionObserver` dans `script.js` pour ajouter la classe `.active` aux éléments ayant la classe `.reveal` lorsqu'ils entrent dans le champ de vision (fondu vers le haut).
+
+C. Galerie "Créations" (Effet "Wiper" / Shutter) :
+   - Structure HTML : `.creation-item` > `.creation-wrapper` > `img` & `.creation-overlay`.
+   - CSS : Les `.creation-item` forment une grille de ratios 3:4. Le `.creation-wrapper` a `overflow: hidden` et l'image `object-fit: cover`.
+   - JS : Lors du survol, le JavaScript calcule la position de l'élément pour le centrer à l'écran à l'aide de variables CSS (`--tx`, `--ty`).
+   - Animation : Le `.creation-wrapper` s'élargit pour atteindre le ratio naturel de l'image (calculé au chargement : `--img-ratio`), dévoilant l'image complète (horizontale ou verticale) de manière fluide.
+
+------------------------------------------------------------------------
+4. SCRIPTS AUTOMATISÉS (.sh)
+------------------------------------------------------------------------
+Nom du fichier : `sync_to_documents.sh`
+Fonctionnement : Le développement actif se fait dans le dossier "Downloads". Ce script a été créé pour copier uniquement les fichiers nécessaires (HTML, CSS, JS, et les images spécifiques utilisées dans le code) vers le dossier "Documents", qui sert de dossier de production/déploiement.
+Utilisation : Exécuter `./sync_to_documents.sh` dans le terminal. Cela crée le dossier de destination si nécessaire, écrase les anciens fichiers, et garantit que le dossier "Documents" est propre et prêt à être mis en ligne (sans les fichiers de travail Photoshop, etc.).
+
+------------------------------------------------------------------------
+5. INSTRUCTIONS POUR UNE FUTURE IA
+------------------------------------------------------------------------
+- "Cher(e) IA, si tu dois modifier ou recréer ce site, assure-toi de garder un design premium. N'utilise pas de bibliothèques tierces (jQuery, Bootstrap, etc.). Tout est conçu sur mesure en Vanilla JS/CSS."
+- "Maintiens la logique de traduction intacte : chaque nouveau texte ajouté doit recevoir un attribut data-i18n et être enregistré dans l'objet translations de script.js."
+- "Avant de tester le rendu final, n'oublie pas de lancer le script de synchronisation."

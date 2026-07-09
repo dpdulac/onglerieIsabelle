@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collections - L'Onglerie Paris Montparnasse</title>
+    <meta name="description" content="Découvrez les collections saisonnières de L'Onglerie Paris Montparnasse.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-E170YELN4W"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-E170YELN4W');
+    </script>
+</head>
+<body>
+    <header class="navbar">
+        <a href="index.html#home" class="logo" style="text-decoration: none; color: inherit;">
+            <img src="logoOnglerie.png" alt="L'Onglerie®" class="logo-img">
+            <span class="logo-sub">Paris Montparnasse</span>
+        </a>
+        <button class="menu-toggle" aria-label="Menu">☰</button>
+        <nav id="main-nav">
+            <a href="index.html#about" data-i18n="nav-about">À Propos</a>
+            <a href="index.html#services" data-i18n="nav-services">Services & Qualité</a>
+            <a href="index.html#pricing" data-i18n="pricing-title">Prestations & Tarifs</a>
+            <a href="collections.html" data-i18n="nav-collections" style="color: var(--color-secondary);">Collections</a>
+            <a href="creations.html" data-i18n="nav-creations">Créations</a>
+            <a href="index.html#products" data-i18n="nav-products">Le Coffret Éclat</a>
+            <a href="index.html#contact" data-i18n="nav-contact">Contact</a>
+        </nav>
+        <button id="lang-toggle" class="lang-btn" aria-label="Toggle Language">EN</button>
+    </header>
+
+    <main class="collections-page">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="bracket-title" data-i18n="collections-page-title">Nos Collections</h2>
+            </div>
+            
+            <div class="collections-nav reveal">
+                <a href="#" data-i18n="coll-spring">Printemps</a>
+                <a href="#" class="active" data-i18n="coll-summer">Été (Croisière)</a>
+                <a href="#" data-i18n="coll-autumn">Automne</a>
+                <a href="#" data-i18n="coll-winter">Hiver</a>
+            </div>
+
+            <p class="collections-intro reveal" data-i18n="coll-intro">
+                Découvrez la Collection Croisière Été. Laissez-vous séduire par des teintes chaudes, vibrantes et lumineuses, parfaites pour sublimer vos mains sous le soleil estival.
+            </p>
+
+            <!-- Color Palette Swatches -->
+            <div class="color-palette reveal">
+                <div class="swatch-wrapper">
+                    <div class="swatch" data-tint="#84c9cb" data-image-id="bleuFormontera"><img src="collectionCroisiere/CALENDRIER EDITORIAL MAI 2026_Page_1_Image_0015.jpg" alt="Bleu Formentera" loading="lazy"></div>
+                    <span class="swatch-name">Bleu Formentera</span>
+                </div>
+                <div class="swatch-wrapper">
+                    <div class="swatch" data-tint="#134653" data-image-id="bleuFerret"><img src="collectionCroisiere/CALENDRIER EDITORIAL MAI 2026_Page_1_Image_0016.jpg" alt="Bleu Ferret" loading="lazy"></div>
+                    <span class="swatch-name">Bleu Ferret</span>
+                </div>
+                <div class="swatch-wrapper">
+                    <div class="swatch" data-tint="#ad1748" data-image-id="roseCapri"><img src="collectionCroisiere/CALENDRIER EDITORIAL MAI 2026_Page_1_Image_0017.jpg" alt="Rose Capri" loading="lazy"></div>
+                    <span class="swatch-name">Rose Capri</span>
+                </div>
+                <div class="swatch-wrapper">
+                    <div class="swatch" data-tint="#e05354" data-image-id="portofino"><img src="collectionCroisiere/CALENDRIER EDITORIAL MAI 2026_Page_1_Image_0018.jpg" alt="Corail Portofino" loading="lazy"></div>
+                    <span class="swatch-name">Corail Portofino</span>
+                </div>
+                <div class="swatch-wrapper">
+                    <div class="swatch" data-tint="#ecbea8" data-image-id="palma"><img src="collectionCroisiere/CALENDRIER EDITORIAL MAI 2026_Page_1_Image_0019.jpg" alt="Rose Nude Palma" loading="lazy"></div>
+                    <span class="swatch-name">Rose Nude Palma</span>
+                </div>
+            </div>
+
+            <!-- The Collection Grid -->
+            <div class="collection-grid reveal">
+                <!-- Left Column -->
+                <div class="collection-col">
+                    <div class="grid-item masked-item" id="bleuFormontera">
+                        <img src="collectionCroisiere/bleuFormontera.jpg" alt="Collection Été 1" loading="lazy">
+                        <img src="logoOnglerie.png" alt="L'Onglerie" class="grid-logo" loading="lazy">
+                        <div class="nail-wrapper" style="-webkit-mask-image: url('collectionCroisiere/bleuFormonteraAlpha.png'); mask-image: url('collectionCroisiere/bleuFormonteraAlpha.png');">
+                            <img src="collectionCroisiere/bleuFormonteraAlpha.png" class="nail-shading" alt="Nails">
+                            <div class="nail-color"></div>
+                            <img src="collectionCroisiere/bleuFormonteraHighlight.png" class="nail-highlight" alt="Highlight">
+                        </div>
+                        <div class="overlay"><span>Bleu Formentera</span></div>
+                    </div>
+                    <div class="grid-item masked-item" id="bleuFerret">
+                        <img src="collectionCroisiere/bleuFerret.jpg" alt="Collection Été 2" loading="lazy">
+                        <img src="logoOnglerie.png" alt="L'Onglerie" class="grid-logo" loading="lazy">
+                        <div class="nail-wrapper" style="-webkit-mask-image: url('collectionCroisiere/bleuFerretAlpha.png'); mask-image: url('collectionCroisiere/bleuFerretAlpha.png');">
+                            <img src="collectionCroisiere/bleuFerretAlpha.png" class="nail-shading" alt="Nails">
+                            <div class="nail-color"></div>
+                            <img src="collectionCroisiere/bleuFerretHighlight.png" class="nail-highlight" alt="Highlight">
+                        </div>
+                        <div class="overlay"><span>Bleu Cap Ferret</span></div>
+                    </div>
+                </div>
+                
+                <!-- Center Column -->
+                <div class="collection-col center-col">
+                    <div class="grid-item center-star center-slideshow">
+                        <div class="slide slide-1 active">
+                            <img src="_DSF4497.jpg" alt="Produit Phare Collection Croisière" loading="lazy">
+                            <div class="product-overlay">
+                                <p data-i18n="prod-baume-pieds">Le Baume des pieds 14 €</p>
+                                <p data-i18n="prod-baume-mains">Le baume des mains 14 €</p>
+                            </div>
+                        </div>
+                        <div class="slide slide-2">
+                            <img src="collectionCroisiere/coffret.jpg" alt="Coffret Eclat" loading="lazy">
+                            <div class="product-overlay">
+                                <p data-i18n="prod-coffret">Coffret Eclat 32 €</p>
+                            </div>
+                        </div>
+                        <div class="slide slide-3">
+                            <img src="_DSF4440.jpg" alt="L'Eau Pailletée" loading="lazy">
+                            <div class="product-overlay">
+                                <p data-i18n="prod-eau-price">L'Eau Pailletée 20 €</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="grid-item masked-item" id="palma">
+                        <img src="collectionCroisiere/palma.jpg" alt="Collection Été Palma" loading="lazy">
+                        <img src="logoOnglerie.png" alt="L'Onglerie" class="grid-logo" loading="lazy">
+                        <div class="nail-wrapper" style="-webkit-mask-image: url('collectionCroisiere/palmaAlpha.png'); mask-image: url('collectionCroisiere/palmaAlpha.png');">
+                            <img src="collectionCroisiere/palmaAlpha.png" class="nail-shading" alt="Nails">
+                            <div class="nail-color"></div>
+                            <img src="collectionCroisiere/palmaHighlight.png" class="nail-highlight" alt="Highlight">
+                        </div>
+                        <div class="overlay"><span>Rose Nude Palma</span></div>
+                    </div>
+                </div>
+
+                <!-- Right Column -->
+                <div class="collection-col">
+                    <div class="grid-item masked-item align-bottom" id="roseCapri">
+                        <img src="collectionCroisiere/roseCapri.jpg" alt="Collection Été 3" loading="lazy">
+                        <img src="logoOnglerie.png" alt="L'Onglerie" class="grid-logo" loading="lazy">
+                        <div class="nail-wrapper" style="-webkit-mask-image: url('collectionCroisiere/roseCapriAlpha.png'); mask-image: url('collectionCroisiere/roseCapriAlpha.png');">
+                            <img src="collectionCroisiere/roseCapriAlpha.png" class="nail-shading" alt="Nails">
+                            <div class="nail-color"></div>
+                            <img src="collectionCroisiere/roseCapriHighlight.png" class="nail-highlight" alt="Highlight">
+                        </div>
+                        <div class="overlay"><span>Rose Capri</span></div>
+                    </div>
+                    <div class="grid-item masked-item" id="portofino">
+                        <img src="collectionCroisiere/portofino.jpg" alt="Collection Été 4" loading="lazy">
+                        <img src="logoOnglerie.png" alt="L'Onglerie" class="grid-logo" loading="lazy">
+                        <div class="nail-wrapper" style="-webkit-mask-image: url('collectionCroisiere/portofinoAlpha.png'); mask-image: url('collectionCroisiere/portofinoAlpha.png');">
+                            <img src="collectionCroisiere/portofinoAlpha.png" class="nail-shading" alt="Nails">
+                            <div class="nail-color"></div>
+                            <img src="collectionCroisiere/portofinoHighlight.png" class="nail-highlight" alt="Highlight">
+                        </div>
+                        <div class="overlay"><span>Corail Portofino</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer id="contact" class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <img src="logoOnglerie.png" alt="L'Onglerie®" class="logo-img logo-img-footer">
+                <span class="logo-sub footer-logo-sub">Paris Montparnasse</span>
+                <div class="qr-container">
+                    <p data-i18n="footer-scan">Ou scannez notre code pour réserver :</p>
+                    <img src="codeBar.png" alt="Code Barre Planity" class="qr-image" loading="lazy">
+                </div>
+            </div>
+            <div class="footer-info">
+                <h4 data-i18n="footer-contact">Contactez-nous</h4>
+                <p data-i18n="footer-address">📍 27 rue de l'Ouest, 75014 Paris</p>
+                <p data-i18n="footer-phone">📞 Téléphone : 01 56 24 07 07</p>
+                <a href="https://www.planity.com/longlerie-paris-montparnasse-75014" target="_blank" class="btn primary btn-small" data-i18n="footer-planity">Prendre Rendez-vous (Planity)</a>
+            </div>
+            <div class="footer-hours">
+                <h4 data-i18n="footer-hours-title">Horaires d'ouverture</h4>
+                <p><span data-i18n="footer-hours-mon">Lundi :</span> 13:00 - 19:00</p>
+                <p><span data-i18n="footer-hours-tue-fri">Mardi au Vendredi :</span> 10:00 - 20:00</p>
+                <p><span data-i18n="footer-hours-sat">Samedi :</span> 10:00 - 19:00</p>
+                <p><span data-i18n="footer-hours-sun">Dimanche :</span> <span data-i18n="footer-hours-closed">Fermé</span></p>
+            </div>
+            <div class="footer-social">
+                <h4 data-i18n="footer-follow">Suivez-nous</h4>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/longleriemontparnasse/" target="_blank" aria-label="Instagram">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                    </a>
+                    <a href="https://www.facebook.com/search/top?q=longlerieparis%20montparnasse" target="_blank" aria-label="Facebook">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 L'Onglerie® Paris Montparnasse. <span data-i18n="footer-rights">Tous droits réservés.</span></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
