@@ -205,6 +205,53 @@ nav a:hover::after {
     box-shadow: 0 8px 25px rgba(228, 187, 169, 0.6);
 }
 
+.btn.secondary {
+    background-color: transparent;
+    color: var(--color-secondary);
+    border: 1.5px solid var(--color-secondary);
+}
+
+.btn.secondary:hover {
+    background-color: var(--color-secondary);
+    color: var(--color-text-light);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(182, 118, 137, 0.3);
+}
+
+.footer .btn.secondary {
+    color: var(--color-primary);
+    border-color: var(--color-primary);
+}
+
+.footer .btn.secondary:hover {
+    background-color: var(--color-primary);
+    color: var(--color-text-light);
+    box-shadow: 0 8px 25px rgba(228, 187, 169, 0.4);
+}
+
+.cta-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: center;
+}
+
+.cta-group.centered {
+    justify-content: center;
+}
+
+.footer-cta-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.6rem;
+    margin-top: 1rem;
+}
+
+.footer-cta-group .btn-small {
+    margin-top: 0;
+}
+
 /* Layout Containers */
 .container {
     max-width: 1200px;

@@ -9,6 +9,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://widget.treatwell.fr/common/venue-menu/css/widget-button.css" media="screen">
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-E170YELN4W"></script>
     <script>
@@ -182,7 +183,10 @@
                 <h4 data-i18n="footer-contact">Contactez-nous</h4>
                 <p data-i18n="footer-address">📍 27 rue de l'Ouest, 75014 Paris</p>
                 <p data-i18n="footer-phone">📞 Téléphone : 01 56 24 07 07</p>
-                <a href="https://www.planity.com/longlerie-paris-montparnasse-75014" target="_blank" class="btn primary btn-small" data-i18n="footer-planity">Prendre Rendez-vous (Planity)</a>
+                <div class="footer-cta-group">
+                    <a href="https://www.planity.com/longlerie-paris-montparnasse-75014" target="_blank" rel="noopener noreferrer" class="btn primary btn-small" data-i18n="footer-planity">Prendre Rendez-vous (Planity)</a>
+                    <a href="https://trea.tw/nWzc9uJzLcUdLLYp9" target="_blank" rel="noopener noreferrer" class="btn secondary btn-small" data-i18n="footer-treatwell" onclick="if (window.wahanda && wahanda.openOnlineBookingWidget) { wahanda.openOnlineBookingWidget('https://widget.treatwell.fr/salon/554989/menu/'); return false; }">Prendre Rendez-vous (Treatwell)</a>
+                </div>
             </div>
             <div class="footer-hours">
                 <h4 data-i18n="footer-hours-title">Horaires d'ouverture</h4>
@@ -208,6 +212,7 @@
         </div>
     </footer>
 
+    <script src="https://widget.treatwell.fr/common/venue-menu/javascript/widget-button.js?v1"></script>
     <script src="script.js"></script>
 </body>
 </html>
