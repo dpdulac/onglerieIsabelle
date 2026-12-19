@@ -335,8 +335,183 @@ const translations = {
         'video-6': 'Glitter Water',
         'video-7': 'Cat Eye Effect',
         'video-8': 'Nail Tips',
-        'video-9': 'Art Deco Inspiration',
-
+        'video-9': 'Art Deco Inspiration'
+    },
+    ru: {
+        'nav-about': 'О нас',
+        'nav-services': 'Услуги и качество',
+        'nav-products': 'Набор Сияние',
+        'nav-collections': 'Коллекции',
+        'nav-contact': 'Контакты',
+        'hero-title': 'Элегантность до кончиков ногтей',
+        'hero-subtitle': 'Откройте для себя совершенство и мастерство L\'Onglerie Paris Montparnasse.',
+        'hero-cta': 'Записаться',
+        'hero-cta-treatwell': 'Записаться на Treatwell',
+        'modal-booking-title': 'Выберите платформу',
+        'modal-booking-subtitle': 'Запишитесь онлайн удобным для вас способом:',
+        'modal-planity': 'Записаться на Planity',
+        'modal-treatwell': 'Записаться на Treatwell',
+        'about-title': 'Isabelle Gitton',
+        'about-subtitle': 'Руководитель и мастер ногтевого сервиса',
+        'about-text1': 'Увлечённая красотой рук и ног, Изабель приглашает вас в уютную и профессиональную атмосферу. Благодаря высокому мастерству и вниманию к каждой детали каждая процедура становится особенным опытом.',
+        'about-text2': 'Профессионализм и качество сервиса — основа нашего салона, гарантирующая безупречный и стойкий результат.',
+        'about-cta': 'Познакомиться с командой',
+        'about-home-title': 'Наша команда',
+        'about-page-title': 'О нас',
+        'about-page-subtitle': 'Познакомьтесь с командой L\'Onglerie Paris Montparnasse.',
+        'team-section-title': 'Команда салона',
+        'team-role-manager': 'Руководитель и мастер',
+        'team-role-stylist': 'Мастер ногтевого сервиса',
+        'services-title': 'Услуги и хартия качества',
+        'services-subtitle': 'Высококачественная продукция, произведённая во Франции, в строгом соответствии с нашей хартией совершенства.',
+        'diploma-text': 'Наша гарантия профессионализма:',
+        'feature-1-title': 'Сделано во Франции',
+        'feature-1-text': 'Мы отдаём предпочтение локальному производству и французскому качеству для всех средств ухода.',
+        'feature-2-title': 'Премиальный сервис',
+        'feature-2-text': 'Индивидуальный приём и непревзойдённое мастерство для красоты ваших рук и ног.',
+        'feature-3-title': 'Хартия совершенства',
+        'feature-3-text': 'Строгие протоколы гигиены и использование средств, бережно ухаживающих за вашими ногтями.',
+        'products-title': 'Новинка',
+        'products-subtitle': 'Набор Сияние (Le Coffret Éclat)',
+        'products-text': 'Откройте для себя нашу новую эксклюзивную коллекцию. Идеальный набор для сияющих ногтей каждый день.',
+        'products-summer-glow': 'Солнце, красота и сияющий штрих',
+        'prod-coffret': 'Набор Сияние 32 €',
+        'prod-eau': 'Сияющая вода (Eau Pailletée)',
+        'prod-eau-price': 'Сияющая вода 20 €',
+        'prod-baume-pieds': 'Бальзам для ног 14 €',
+        'prod-baume-mains': 'Бальзам для рук 14 €',
+        'prod-applicator': 'Кисть-аппликатор',
+        'prod-lime': 'Пилка Леопард',
+        'prod-situation1': 'Идеальный жест',
+        'prod-hands': 'Красота на кончиках пальцев',
+        'prod-nail-art': 'Нейл-арт Леопард',
+        'pricing-title': 'Услуги и цены',
+        'pricing-subtitle': 'Ознакомьтесь с нашими услугами и прайс-листом.',
+        'pricing-gel-vernis': 'Гель, акригель и покрытие',
+        'price-pose-complete-vernis': 'Полное наращивание + классический лак',
+        'price-pose-complete-couleur': 'Полное наращивание и стойкое цветное покрытие',
+        'price-remplissage-couleur-3sem': 'Коррекция и стойкий цвет (каждые 3 недели)',
+        'price-remplissage-vernis-3sem': 'Коррекция и классический лак (каждые 3 недели)',
+        'price-vernis-semi-permanent': 'Гель-лак (Semi-permanent)',
+        'price-pose-vernis-sp-gainant': 'Укрепляющее покрытие гель-лаком',
+        'price-vsp-pose-depose': 'Гель-лак: снятие и новое покрытие',
+        'price-depose-pose-sp-mains-pieds': 'Снятие и покрытие гель-лаком (руки и ноги)',
+        'price-depose-pose-vsp-gainant': 'Снятие и укрепляющее покрытие гель-лаком',
+        'pricing-mains': 'Красота рук и ногтей',
+        'price-soin-main-sig': 'Фирменный уход за руками',
+        'price-soin-ongles-forme-contour': 'Уход за ногтями (форма, кутикула и полировка)',
+        'price-mise-beaute-mains': 'Экспресс-уход за ногтями с покрытием лаком',
+        'price-contours-pro': 'Профессиональная обработка кутикулы',
+        'price-soin-legende-men': 'Мужской уход за руками',
+        'price-vernis-classique-sans-limage': 'Классический лак без опила',
+        'price-pose-vernis-classique': 'Покрытие классическим лаком',
+        'price-vernis-classique-french': 'Классический френч',
+        'price-ongle-casse-musicien': 'Ремонт сломанного ногтя для музыкантов',
+        'price-ongle-casse-repare-presta': 'Ремонт сломанного ногтя во время процедуры',
+        'pricing-pieds': 'Уход за ногами (Педикюр)',
+        'price-soin-ongles-forme-contour-pieds': 'Уход за ногтями ног (форма, кутикула, полировка)',
+        'price-mise-beaute-pieds': 'Базовый педикюр с покрытием лаком',
+        'price-soin-pieds-sig-balneo': 'Фирменный спа-педикюр (Balnéo)',
+        'price-soin-paraffine': 'Парафинотерапия',
+        'price-callosites-elimination': 'Удаление огрубевшей кожи',
+        'price-callosites-express': 'Экспресс-обработка стоп',
+        'price-duo-anti-callosites-vsp': 'Дуэт: обработка стоп + гель-лак',
+        'price-duo-soin-balneo-vsp': 'Дуэт: спа-уход Balnéo + гель-лак',
+        'price-modelage-pieds': 'Массаж стоп (ванночка Balnéo и масла)',
+        'price-soin-sig-vsp-pieds': 'Фирменный уход и гель-лак для ног',
+        'price-ongle-unite-pieds': 'Восстановление одного ногтя на ноге',
+        'pricing-finitions-art': 'Дизайн, снятие и Nail Art',
+        'price-finition-babyboomer': 'Покрытие Babyboomer',
+        'price-finition-french': 'Покрытие Френч',
+        'price-deco-simple': 'Простой декор (стразы / блёстки / стемпинг)',
+        'price-deco-artistique': 'Художественная роспись (Nail Art)',
+        'price-devis': 'По расчёту',
+        'price-depose-signature': 'Фирменное снятие геля (опил и уход)',
+        'price-depose-vsp-limage-soin': 'Снятие гель-лака, опил и увлажняющий уход',
+        'price-depose-express-sans-limage': 'Экспресс-снятие без опила',
+        'price-depose-pose-piercing': 'Снятие и/или установка пирсинга на ноготь',
+        'desc-pose-complete-vernis': 'Удлинение ногтей и покрытие классическим лаком на ваш выбор.',
+        'desc-pose-complete-couleur': 'Удлинение ногтей со стойким цветным покрытием.',
+        'desc-remplissage-couleur-3sem': 'Коррекция отросших ногтей и обновление стойкого цвета.',
+        'desc-remplissage-vernis-3sem': 'Коррекция отросших ногтей и обновление классического лака.',
+        'desc-vernis-semi-permanent': 'Нанесение стойкого гель-лака с сушкой под UV/LED-лампой.',
+        'desc-pose-vernis-sp-gainant': 'Укрепляющее покрытие гель-лаком для защиты хрупких ногтей.',
+        'desc-vsp-pose-depose': 'Снятие старого гель-лака и нанесение нового за один визит.',
+        'desc-depose-pose-sp-mains-pieds': 'Полный комплекс снятия и нового покрытия для рук и ног.',
+        'desc-depose-pose-vsp-gainant': 'Снятие прежнего покрытия и нанесение укрепляющего гель-лака.',
+        'desc-soin-main-sig': 'Полный уход: придание формы, скраб, кутикула, маска, массаж и защитная база.',
+        'desc-soin-ongles-forme-contour': 'Базовый уход: придание формы, обработка кутикулы и полировка.',
+        'desc-mise-beaute-mains': 'Быстрый уход за руками с нанесением выбранного лака.',
+        'desc-contours-pro': 'Тщательная обработка кутикулы для идеального контура перед покрытием.',
+        'desc-soin-legende-men': 'Специальный уход для увлажнения и аккуратности мужских рук.',
+        'desc-vernis-classique-sans-limage': 'Быстрое нанесение классического лака на подготовленные ногти.',
+        'desc-pose-vernis-classique': 'Лёгкая подготовка ногтей и аккуратное нанесение классического лака.',
+        'desc-vernis-classique-french': 'Классический лак со знаменитым французским маникюром.',
+        'desc-ongle-casse-musicien': 'Сверхпрочное точечное восстановление ногтя, идеально для музыкантов.',
+        'desc-ongle-casse-repare-presta': 'Быстрое восстановление повреждённого ногтя во время процедуры.',
+        'desc-soin-ongles-forme-contour-pieds': 'Уход за ногтями ног: опил, кутикула и полировка.',
+        'desc-mise-beaute-pieds': 'Базовый уход за стопами и нанесение классического лака.',
+        'desc-soin-pieds-sig-balneo': 'Глубокий спа-уход с расслабляющей ванночкой, скрабом, кутикулой, массажем и лаком.',
+        'desc-soin-paraffine': 'Тёплая парафиновая ванночка для интенсивного увлажнения сухой кожи стоп.',
+        'desc-callosites-elimination': 'Целенаправленный уход для удаления натоптышей и мягкости стоп.',
+        'desc-callosites-express': 'Быстрая обработка огрубевших участков для регулярного ухода.',
+        'desc-duo-anti-callosites-vsp': 'Полная обработка стоп в сочетании с покрытием гель-лаком.',
+        'desc-duo-soin-balneo-vsp': 'Расслабляющий спа-уход Balnéo в сочетании со стойким гель-лаком.',
+        'desc-modelage-pieds': 'Ванночка Balnéo и расслабляющий массаж стоп с эфирными маслами.',
+        'desc-soin-sig-vsp-pieds': 'Фирменный уход за ногами в сочетании с покрытием гель-лаком.',
+        'desc-ongle-unite-pieds': 'Восстановление или специальный уход за одним ногтем на ноге.',
+        'desc-finition-babyboomer': 'Нежный естественный градиент от розового к белому на кончике ногтя.',
+        'desc-finition-french': 'Вечная классика с аккуратно выделенным белым кончиком ногтя.',
+        'desc-deco-simple': 'Декор стразами, блёстками или стемпингом.',
+        'desc-deco-artistique': 'Уникальный дизайн и ручная роспись ногтей (индивидуальный Nail Art).',
+        'desc-depose-signature': 'Бережное снятие геля или акригеля с полным восстанавливающим уходом.',
+        'desc-depose-vsp-limage-soin': 'Снятие гель-лака, придание формы и увлажняющий уход.',
+        'desc-depose-express-sans-limage': 'Быстрое снятие покрытия без обработки натурального ногтя.',
+        'desc-depose-pose-piercing': 'Безопасное снятие и/или установка украшения (пирсинга) на ноготь.',
+        'footer-contact': 'Свяжитесь с нами',
+        'footer-address': '27 rue de l\'Ouest, 75014 Paris',
+        'footer-phone': 'Телефон: 01 56 24 07 07',
+        'footer-planity': 'Записаться (Planity)',
+        'footer-treatwell': 'Записаться (Treatwell)',
+        'footer-scan': 'Или отсканируйте код для записи:',
+        'footer-hours-title': 'Часы работы',
+        'footer-hours-mon': 'Понедельник:',
+        'footer-hours-tue-fri': 'Вторник – Пятница:',
+        'footer-hours-sat': 'Суббота:',
+        'footer-hours-sun': 'Воскресенье:',
+        'footer-hours-closed': 'Закрыто',
+        'footer-follow': 'Подписывайтесь',
+        'footer-rights': 'Все права защищены.',
+        'collections-page-title': 'Наши коллекции',
+        'coll-spring': 'Весна',
+        'coll-summer': 'Лето (Круиз)',
+        'coll-autumn': 'Осень',
+        'coll-winter': 'Зима',
+        'coll-intro': 'Откройте для себя летнюю круизную коллекцию. Позвольте себе влюбиться в тёплые, яркие и сияющие оттенки для ваших рук под летним солнцем.',
+        'nav-creations': 'Работы',
+        'creations-page-title': 'Наши работы',
+        'creations-intro': 'Откройте для себя мастерство наших стилистов через эти уникальные работы. Точность в каждой детали для красоты ваших рук каждый день.',
+        'creations-videos-title': 'Наши видео',
+        'video-1': 'Сентябрьская коллекция',
+        'video-2': 'Образ Зои',
+        'video-3': 'Мастерство',
+        'video-4': 'Хэллоуин',
+        'video-5': 'День матери',
+        'video-6': 'Сияющая вода',
+        'video-7': 'Эффект «кошачий глаз»',
+        'video-8': 'Наращивание типсами',
+        'video-9': 'Вдохновение Ар-деко',
+        'creation-1': 'Естественная элегантность',
+        'creation-2': 'Пудровая нежность',
+        'creation-3': 'Чистые линии',
+        'creation-4': 'Голубая пауза',
+        'creation-5': 'Глубокий океан',
+        'creation-6': 'Смелый стиль',
+        'creation-7': 'Абстрактное искусство',
+        'creation-8': 'Пастельная гармония',
+        'creation-9': 'Тонкое сияние',
+        'creation-10': 'Точность',
+        'creation-11': 'Ар-деко'
     }
 };
 
@@ -370,7 +545,7 @@ function setLanguage(lang) {
     // Update diploma image according to language
     const diplomaImg = document.getElementById('diploma-img');
     const diplomaLightboxImg = document.getElementById('diploma-lightbox-img');
-    const diplomaSrc = lang === 'en' ? 'diploma-en.jpg' : 'diploma-fr.jpg';
+    const diplomaSrc = lang === 'en' ? 'diploma-en.jpg' : (lang === 'ru' ? 'diploma-ru.jpg' : 'diploma-fr.jpg');
     if (diplomaImg) {
         diplomaImg.src = diplomaSrc;
     }
@@ -378,9 +553,20 @@ function setLanguage(lang) {
         diplomaLightboxImg.src = diplomaSrc;
     }
 
-    // Update toggle button text
-    const langBtn = document.getElementById('lang-toggle');
-    langBtn.textContent = lang === 'fr' ? 'EN' : 'FR';
+    // Update logo image and subtitle according to language
+    const logoSrc = lang === 'ru' ? 'logoOnglerie-ru.png' : 'logoOnglerie.png';
+    document.querySelectorAll('img.logo-img, img.grid-logo').forEach(img => {
+        img.src = logoSrc;
+    });
+    document.querySelectorAll('.logo-sub').forEach(sub => {
+        sub.textContent = lang === 'ru' ? 'Париж Монпарнас' : 'Paris Montparnasse';
+    });
+
+    // Sync language selector dropdown
+    const langSelect = document.getElementById('lang-select');
+    if (langSelect) {
+        langSelect.value = lang;
+    }
 }
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -415,21 +601,19 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
-    // Language Toggle Listener
-    const langBtn = document.getElementById('lang-toggle');
-    langBtn.addEventListener('click', () => {
-        const newLang = currentLang === 'fr' ? 'en' : 'fr';
-        
-        // Save to local storage
-        localStorage.setItem('lang', newLang);
-        
-        // Use View Transitions API if supported for smooth state change
-        if (document.startViewTransition) {
-            document.startViewTransition(() => setLanguage(newLang));
-        } else {
-            setLanguage(newLang);
-        }
-    });
+    // Language Dropdown Listener
+    const langSelect = document.getElementById('lang-select');
+    if (langSelect) {
+        langSelect.addEventListener('change', (e) => {
+            const newLang = e.target.value;
+            localStorage.setItem('lang', newLang);
+            if (document.startViewTransition) {
+                document.startViewTransition(() => setLanguage(newLang));
+            } else {
+                setLanguage(newLang);
+            }
+        });
+    }
 
     // Fallback for scroll animations if CSS animation-timeline is not supported
     if (!CSS.supports('animation-timeline: view()')) {
