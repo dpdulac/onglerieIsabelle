@@ -334,6 +334,158 @@ nav a:hover::after {
     width: 100%;
 }
 
+/* About / Team Page */
+.about-page {
+    padding-top: 120px;
+    padding-bottom: 4rem;
+    min-height: 80vh;
+}
+
+.about-featured {
+    margin-top: 2rem;
+    margin-bottom: 5rem;
+}
+
+.team-section {
+    padding-top: 2rem;
+    border-top: 1px solid rgba(228, 187, 169, 0.35);
+}
+
+.team-heading {
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    color: var(--color-text-dark);
+    margin-bottom: 2.5rem;
+    text-align: center;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(240px, 380px));
+    justify-content: center;
+    gap: 3rem;
+}
+
+.team-card {
+    text-align: center;
+}
+
+.team-photo-wrapper {
+    overflow: hidden;
+    border-radius: var(--border-radius);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+    margin-bottom: 1.2rem;
+    background: #fff;
+}
+
+.team-photo-wrapper img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.team-card:hover .team-photo-wrapper img {
+    transform: scale(1.03);
+}
+
+.team-info h4 {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    color: var(--color-text-dark);
+    margin-bottom: 0.3rem;
+}
+
+.team-info p {
+    color: var(--color-secondary);
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+/* Home Team Preview Strip */
+.home-team-strip {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(150px, 220px));
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 1.5rem;
+}
+
+.home-team-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: var(--color-text-dark);
+}
+
+.home-team-photo {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    margin-bottom: 0.75rem;
+    background: #fff;
+}
+
+.home-team-photo img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.35s ease;
+}
+
+.home-team-item:hover .home-team-photo img {
+    transform: scale(1.06);
+}
+
+.home-team-name {
+    font-family: var(--font-heading);
+    font-size: 1.15rem;
+    color: var(--color-text-dark);
+}
+
+.home-team-role {
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    color: var(--color-secondary);
+    font-weight: 500;
+    margin-top: 0.25rem;
+    text-align: center;
+    opacity: 0;
+    transform: translateY(4px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.home-team-item:hover .home-team-role {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (hover: none) {
+    .home-team-role {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+    .team-grid {
+        grid-template-columns: 1fr;
+        max-width: 360px;
+        margin: 0 auto;
+        gap: 2.5rem;
+    }
+    .home-team-strip {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 0.75rem;
+    }
+    .home-team-item span {
+        font-size: 0.9rem;
+        text-align: center;
+    }
+}
+
 /* Layout Containers */
 .container {
     max-width: 1200px;
@@ -350,28 +502,27 @@ nav a:hover::after {
     min-height: 100vh;
     display: flex;
     align-items: center;
-    padding: 0 5%;
+    padding: 130px 5% 2rem 5%;
     position: relative;
     overflow: hidden;
-    padding-top: 80px; /* Offset for navbar */
 }
 
 .hero-content {
     flex: 1;
     z-index: 2;
     padding-right: 5%;
-    align-self: flex-end;
-    padding-bottom: 6vh;
 }
 
 .hero-image-wrapper {
     flex: 1.35;
-    height: 88vh;
+    height: calc(100vh - 195px);
+    min-height: 400px;
+    max-height: 680px;
     position: relative;
-    border-radius: 20px 0 0 20px;
+    border-radius: 20px;
     overflow: hidden;
     background-color: #f3e5dc;
-    box-shadow: -10px 10px 40px rgba(0,0,0,0.1);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
 }
 
 .hero-image {
@@ -925,18 +1076,17 @@ nav a:hover::after {
     .hero {
         flex-direction: column-reverse;
         justify-content: center;
-        padding-top: 100px;
+        padding-top: 120px;
     }
     .hero-image-wrapper {
-        height: 52vh;
+        height: 48vh;
+        min-height: 300px;
         width: 100%;
         border-radius: var(--border-radius);
         margin-bottom: 2rem;
     }
     .hero-content {
         padding-right: 0;
-        align-self: stretch;
-        padding-bottom: 2rem;
         text-align: center;
     }
     .menu-toggle {
