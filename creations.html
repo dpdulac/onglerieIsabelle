@@ -104,9 +104,98 @@
                         <div class="creation-overlay"><span data-i18n="creation-9">Éclat Subtil</span></div>
                     </div>
                 </div>
+                <div class="creation-item">
+                    <div class="creation-wrapper">
+                        <img src="_DSF5307-Edit.jpg" alt="Précision" loading="lazy">
+                        <div class="creation-overlay"><span data-i18n="creation-10">Précision</span></div>
+                    </div>
+                </div>
+                <div class="creation-item">
+                    <div class="creation-wrapper">
+                        <img src="artDecoA.png" alt="Art Deco" loading="lazy">
+                        <div class="creation-overlay"><span data-i18n="creation-11">Art Deco</span></div>
+                    </div>
+                </div>
             </div>
+
+            <section class="creations-videos-section">
+                <div class="section-header reveal">
+                    <h3 class="videos-heading" data-i18n="creations-videos-title">Nos Vidéos</h3>
+                </div>
+                <div class="videos-grid reveal">
+                    <div class="video-card" data-video-src="videos/september2026.mp4">
+                        <video poster="videos/september2026.jpg" muted loop playsinline preload="none">
+                            <source src="videos/september2026.mp4" type="video/mp4">
+                        </video>
+                        <div class="video-play-badge" aria-hidden="true">▶</div>
+                        <div class="creation-overlay"><span data-i18n="video-1">Collection Septembre</span></div>
+                    </div>
+                    <div class="video-card" data-video-src="videos/Zoe.mp4">
+                        <video poster="videos/Zoe.jpg" muted loop playsinline preload="none">
+                            <source src="videos/Zoe.mp4" type="video/mp4">
+                        </video>
+                        <div class="video-play-badge" aria-hidden="true">▶</div>
+                        <div class="creation-overlay"><span data-i18n="video-2">Création Zoé</span></div>
+                    </div>
+                    <div class="video-card" data-video-src="videos/masterC.mp4">
+                        <video poster="videos/masterC.jpg" muted loop playsinline preload="none">
+                            <source src="videos/masterC.mp4" type="video/mp4">
+                        </video>
+                        <div class="video-play-badge" aria-hidden="true">▶</div>
+                        <div class="creation-overlay"><span data-i18n="video-3">Savoir-Faire</span></div>
+                    </div>
+                    <div class="video-card" data-video-src="videos/Hallowen.mp4">
+                        <video poster="videos/Hallowen.jpg" muted loop playsinline preload="none">
+                            <source src="videos/Hallowen.mp4" type="video/mp4">
+                        </video>
+                        <div class="video-play-badge" aria-hidden="true">▶</div>
+                        <div class="creation-overlay"><span data-i18n="video-4">Édition Halloween</span></div>
+                    </div>
+                    <div class="video-card" data-video-src="videos/feteDesMeresB.mp4">
+                        <video poster="videos/feteDesMeresB.jpg" muted loop playsinline preload="none">
+                            <source src="videos/feteDesMeresB.mp4" type="video/mp4">
+                        </video>
+                        <div class="video-play-badge" aria-hidden="true">▶</div>
+                        <div class="creation-overlay"><span data-i18n="video-5">Fête des Mères</span></div>
+                    </div>
+                    <div class="video-card" data-video-src="videos/eauPaillette.mp4">
+                        <video poster="videos/eauPaillette.jpg" muted loop playsinline preload="none">
+                            <source src="videos/eauPaillette.mp4" type="video/mp4">
+                        </video>
+                        <div class="video-play-badge" aria-hidden="true">▶</div>
+                        <div class="creation-overlay"><span data-i18n="video-6">Eau Pailletée</span></div>
+                    </div>
+                    <div class="video-card" data-video-src="videos/catEye_A.mp4">
+                        <video poster="videos/catEye_A.jpg" muted loop playsinline preload="none">
+                            <source src="videos/catEye_A.mp4" type="video/mp4">
+                        </video>
+                        <div class="video-play-badge" aria-hidden="true">▶</div>
+                        <div class="creation-overlay"><span data-i18n="video-7">Effet Cat Eye</span></div>
+                    </div>
+                    <div class="video-card" data-video-src="videos/CapsuleC.mp4">
+                        <video poster="videos/CapsuleC.jpg" muted loop playsinline preload="none">
+                            <source src="videos/CapsuleC.mp4" type="video/mp4">
+                        </video>
+                        <div class="video-play-badge" aria-hidden="true">▶</div>
+                        <div class="creation-overlay"><span data-i18n="video-8">Pose Capsules</span></div>
+                    </div>
+                    <div class="video-card" data-video-src="videos/artDecoB.mp4">
+                        <video poster="videos/artDecoB.jpg" muted loop playsinline preload="none">
+                            <source src="videos/artDecoB.mp4" type="video/mp4">
+                        </video>
+                        <div class="video-play-badge" aria-hidden="true">▶</div>
+                        <div class="creation-overlay"><span data-i18n="video-9">Inspiration Art Déco</span></div>
+                    </div>
+                </div>
+            </section>
         </div>
     </main>
+
+    <!-- Video Lightbox Modal -->
+    <div id="video-lightbox" class="video-lightbox" aria-hidden="true" role="dialog">
+        <button type="button" class="video-lightbox-close" aria-label="Fermer">&times;</button>
+        <video id="video-lightbox-player" controls playsinline></video>
+    </div>
 
     <footer id="contact" class="footer">
         <div class="container footer-content">

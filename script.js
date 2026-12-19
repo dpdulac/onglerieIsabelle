@@ -157,15 +157,17 @@ const translations = {
         'nav-creations': 'Créations',
         'creations-page-title': 'Nos Créations',
         'creations-intro': 'Découvrez le savoir-faire de nos stylistes à travers ces réalisations uniques. Un travail de précision pour sublimer vos mains au quotidien.',
-        'creation-1': 'Élégance Naturelle',
-        'creation-2': 'Douceur Poudrée',
-        'creation-3': 'Ligne Épurée',
-        'creation-4': 'Pause Bleutée',
-        'creation-5': 'Océan Profond',
-        'creation-6': 'Style Audacieux',
-        'creation-7': 'Art Abstrait',
-        'creation-8': 'Harmonie Pastel',
-        'creation-9': 'Éclat Subtil'
+        'creations-videos-title': 'Nos Vidéos',
+        'video-1': 'Collection Septembre',
+        'video-2': 'Création Zoé',
+        'video-3': 'Savoir-Faire',
+        'video-4': 'Édition Halloween',
+        'video-5': 'Fête des Mères',
+        'video-6': 'Eau Pailletée',
+        'video-7': 'Effet Cat Eye',
+        'video-8': 'Pose Capsules',
+        'video-9': 'Inspiration Art Déco',
+
     },
     en: {
         'nav-about': 'About Us',
@@ -324,15 +326,17 @@ const translations = {
         'nav-creations': 'Creations',
         'creations-page-title': 'Our Creations',
         'creations-intro': 'Discover the expertise of our stylists through these unique creations. Precision work to enhance your hands every day.',
-        'creation-1': 'Natural Elegance',
-        'creation-2': 'Powdery Softness',
-        'creation-3': 'Clean Lines',
-        'creation-4': 'Blue Break',
-        'creation-5': 'Deep Ocean',
-        'creation-6': 'Bold Style',
-        'creation-7': 'Abstract Art',
-        'creation-8': 'Pastel Harmony',
-        'creation-9': 'Subtle Glow'
+        'creations-videos-title': 'Our Videos',
+        'video-1': 'September Collection',
+        'video-2': 'Zoé Creation',
+        'video-3': 'Craftsmanship',
+        'video-4': 'Halloween Edition',
+        'video-5': 'Mother\'s Day',
+        'video-6': 'Glitter Water',
+        'video-7': 'Cat Eye Effect',
+        'video-8': 'Nail Tips',
+        'video-9': 'Art Deco Inspiration',
+
     }
 };
 
@@ -362,6 +366,17 @@ function setLanguage(lang) {
             el.textContent = translations[lang][key];
         }
     });
+
+    // Update diploma image according to language
+    const diplomaImg = document.getElementById('diploma-img');
+    const diplomaLightboxImg = document.getElementById('diploma-lightbox-img');
+    const diplomaSrc = lang === 'en' ? 'diploma-en.jpg' : 'diploma-fr.jpg';
+    if (diplomaImg) {
+        diplomaImg.src = diplomaSrc;
+    }
+    if (diplomaLightboxImg) {
+        diplomaLightboxImg.src = diplomaSrc;
+    }
 
     // Update toggle button text
     const langBtn = document.getElementById('lang-toggle');
@@ -618,6 +633,89 @@ document.addEventListener('DOMContentLoaded', () => {
                 }
                 closeBookingModal();
             });
+        });
+    }
+
+    // Creations Video Cards & Lightbox
+    const videoCards = document.querySelectorAll('.video-card');
+    const videoLightbox = document.getElementById('video-lightbox');
+    const videoPlayer = document.getElementById('video-lightbox-player');
+    const videoCloseBtn = videoLightbox ? videoLightbox.querySelector('.video-lightbox-close') : null;
+
+    if (videoCards.length > 0) {
+        videoCards.forEach((card) => {
+            const preview = card.querySelector('video');
+            if (preview) {
+                card.addEventListener('mouseenter', () => {
+                    preview.play().catch(() => {});
+                });
+                card.addEventListener('mouseleave', () => {
+                    preview.pause();
+                    preview.currentTime = 0;
+                });
+            }
+            card.addEventListener('click', () => {
+                if (!videoLightbox || !videoPlayer) return;
+                const src = card.getAttribute('data-video-src');
+                if (!src) return;
+                if (preview) preview.pause();
+                videoPlayer.src = src;
+                videoLightbox.classList.add('is-open');
+                videoLightbox.setAttribute('aria-hidden', 'false');
+                videoPlayer.play().catch(() => {});
+            });
+        });
+    }
+
+    if (videoLightbox && videoPlayer) {
+        const closeVideoLightbox = () => {
+            videoPlayer.pause();
+            videoPlayer.removeAttribute('src');
+            videoPlayer.load();
+            videoLightbox.classList.remove('is-open');
+            videoLightbox.setAttribute('aria-hidden', 'true');
+        };
+        if (videoCloseBtn) {
+            videoCloseBtn.addEventListener('click', closeVideoLightbox);
+        }
+        videoLightbox.addEventListener('click', (e) => {
+            if (e.target === videoLightbox) {
+                closeVideoLightbox();
+            }
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && videoLightbox.classList.contains('is-open')) {
+                closeVideoLightbox();
+            }
+        });
+    }
+
+    // Diploma Lightbox
+    const diplomaThumb = document.getElementById('diploma-img');
+    const diplomaLightbox = document.getElementById('diploma-lightbox');
+    const diplomaCloseBtn = diplomaLightbox ? diplomaLightbox.querySelector('.video-lightbox-close') : null;
+
+    if (diplomaThumb && diplomaLightbox) {
+        const closeDiplomaLightbox = () => {
+            diplomaLightbox.classList.remove('is-open');
+            diplomaLightbox.setAttribute('aria-hidden', 'true');
+        };
+        diplomaThumb.addEventListener('click', () => {
+            diplomaLightbox.classList.add('is-open');
+            diplomaLightbox.setAttribute('aria-hidden', 'false');
+        });
+        if (diplomaCloseBtn) {
+            diplomaCloseBtn.addEventListener('click', closeDiplomaLightbox);
+        }
+        diplomaLightbox.addEventListener('click', (e) => {
+            if (e.target === diplomaLightbox) {
+                closeDiplomaLightbox();
+            }
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && diplomaLightbox.classList.contains('is-open')) {
+                closeDiplomaLightbox();
+            }
         });
     }
 
