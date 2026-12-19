@@ -360,11 +360,13 @@ nav a:hover::after {
     flex: 1;
     z-index: 2;
     padding-right: 5%;
+    align-self: flex-end;
+    padding-bottom: 6vh;
 }
 
 .hero-image-wrapper {
-    flex: 1.2;
-    height: 80vh;
+    flex: 1.35;
+    height: 88vh;
     position: relative;
     border-radius: 20px 0 0 20px;
     overflow: hidden;
@@ -926,13 +928,15 @@ nav a:hover::after {
         padding-top: 100px;
     }
     .hero-image-wrapper {
-        height: 40vh;
+        height: 52vh;
         width: 100%;
         border-radius: var(--border-radius);
         margin-bottom: 2rem;
     }
     .hero-content {
         padding-right: 0;
+        align-self: stretch;
+        padding-bottom: 2rem;
         text-align: center;
     }
     .menu-toggle {
