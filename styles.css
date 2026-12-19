@@ -368,6 +368,7 @@ nav a:hover::after {
     position: relative;
     border-radius: 20px 0 0 20px;
     overflow: hidden;
+    background-color: #f3e5dc;
     box-shadow: -10px 10px 40px rgba(0,0,0,0.1);
 }
 
