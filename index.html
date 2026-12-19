@@ -47,10 +47,7 @@
             <div class="hero-content reveal">
                 <h1 data-i18n="hero-title">L'Élégance Jusqu'au Bout des Ongles</h1>
                 <p data-i18n="hero-subtitle">Découvrez l'excellence et le savoir-faire de L'Onglerie Paris Montparnasse.</p>
-                <div class="cta-group">
-                    <a href="https://www.planity.com/longlerie-paris-montparnasse-75014" target="_blank" rel="noopener noreferrer" class="btn primary" data-i18n="hero-cta">Réserver sur Planity</a>
-                    <a href="https://trea.tw/nWzc9uJzLcUdLLYp9" target="_blank" rel="noopener noreferrer" class="btn secondary" data-i18n="hero-cta-treatwell" onclick="if (window.wahanda && wahanda.openOnlineBookingWidget) { wahanda.openOnlineBookingWidget('https://widget.treatwell.fr/salon/554989/menu/'); return false; }">Réserver sur Treatwell</a>
-                </div>
+                <button type="button" class="btn primary" id="open-booking-modal" data-i18n="hero-cta">Prendre Rendez-vous</button>
             </div>
             <div class="hero-image-wrapper" id="hero-slideshow">
                 <img src="_DSF4517-Edit.jpg" alt="Ongles élégants 1" class="hero-image parallax active" loading="lazy">
@@ -279,6 +276,19 @@
             <p>&copy; 2026 L'Onglerie® Paris Montparnasse. <span data-i18n="footer-rights">Tous droits réservés.</span></p>
         </div>
     </footer>
+
+    <!-- Booking Platform Modal -->
+    <div id="booking-modal" class="booking-modal" aria-hidden="true" role="dialog" aria-labelledby="booking-modal-title">
+        <div class="booking-modal-card">
+            <button type="button" class="booking-modal-close" aria-label="Fermer">&times;</button>
+            <h3 id="booking-modal-title" data-i18n="modal-booking-title">Choisissez votre plateforme</h3>
+            <p data-i18n="modal-booking-subtitle">Réservez votre rendez-vous en ligne selon votre préférence :</p>
+            <div class="booking-modal-actions">
+                <a href="https://www.planity.com/longlerie-paris-montparnasse-75014" target="_blank" rel="noopener noreferrer" class="btn primary" data-i18n="modal-planity">Réserver sur Planity</a>
+                <a href="https://trea.tw/nWzc9uJzLcUdLLYp9" target="_blank" rel="noopener noreferrer" class="btn secondary" id="modal-treatwell-btn" data-i18n="modal-treatwell">Réserver sur Treatwell</a>
+            </div>
+        </div>
+    </div>
 
     <script src="https://widget.treatwell.fr/common/venue-menu/javascript/widget-button.js?v1"></script>
     <script src="script.js"></script>

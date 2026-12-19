@@ -186,11 +186,14 @@ nav a:hover::after {
 .btn {
     display: inline-block;
     padding: 1rem 2rem;
+    border: none;
     border-radius: 30px;
     text-decoration: none;
     font-family: var(--font-body);
+    font-size: 1rem;
     font-weight: 500;
     letter-spacing: 1px;
+    cursor: pointer;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
@@ -250,6 +253,85 @@ nav a:hover::after {
 
 .footer-cta-group .btn-small {
     margin-top: 0;
+}
+
+/* Booking Choice Modal */
+.booking-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+    background: rgba(17, 16, 14, 0.55);
+    backdrop-filter: blur(6px);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+
+.booking-modal.is-open {
+    opacity: 1;
+    visibility: visible;
+}
+
+.booking-modal-card {
+    position: relative;
+    width: 100%;
+    max-width: 460px;
+    padding: 2.5rem 2rem;
+    background: var(--color-bg);
+    border: 1px solid rgba(228, 187, 169, 0.45);
+    border-radius: 18px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.22);
+    text-align: center;
+    transform: translateY(12px) scale(0.98);
+    transition: transform 0.25s ease;
+}
+
+.booking-modal.is-open .booking-modal-card {
+    transform: translateY(0) scale(1);
+}
+
+.booking-modal-card h3 {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    color: var(--color-text-dark);
+    margin-bottom: 0.6rem;
+}
+
+.booking-modal-card p {
+    color: #666;
+    font-size: 0.98rem;
+    margin-bottom: 1.8rem;
+}
+
+.booking-modal-close {
+    position: absolute;
+    top: 0.9rem;
+    right: 1.1rem;
+    background: none;
+    border: none;
+    font-size: 1.8rem;
+    line-height: 1;
+    color: #888;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.booking-modal-close:hover {
+    color: var(--color-text-dark);
+}
+
+.booking-modal-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+}
+
+.booking-modal-actions .btn {
+    width: 100%;
 }
 
 /* Layout Containers */

@@ -8,8 +8,12 @@ const translations = {
         'nav-contact': 'Contact',
         'hero-title': 'L\'Élégance Jusqu\'au Bout des Ongles',
         'hero-subtitle': 'Découvrez l\'excellence et le savoir-faire de L\'Onglerie Paris Montparnasse.',
-        'hero-cta': 'Réserver sur Planity',
+        'hero-cta': 'Prendre Rendez-vous',
         'hero-cta-treatwell': 'Réserver sur Treatwell',
+        'modal-booking-title': 'Choisissez votre plateforme',
+        'modal-booking-subtitle': 'Réservez votre rendez-vous en ligne selon votre préférence :',
+        'modal-planity': 'Réserver sur Planity',
+        'modal-treatwell': 'Réserver sur Treatwell',
         'about-title': 'Isabelle Gitton',
         'about-subtitle': 'Gérante & Styliste/Prothésiste Ongulaire',
         'about-text1': 'Passionnée par la beauté des mains et des pieds, Isabelle vous accueille dans un cadre chaleureux et professionnel. Avec une expertise pointue et une attention au moindre détail, chaque prestation est une expérience unique.',
@@ -164,8 +168,12 @@ const translations = {
         'nav-contact': 'Contact',
         'hero-title': 'Elegance at Your Fingertips',
         'hero-subtitle': 'Discover the excellence and expertise of L\'Onglerie Paris Montparnasse.',
-        'hero-cta': 'Book on Planity',
+        'hero-cta': 'Book an Appointment',
         'hero-cta-treatwell': 'Book on Treatwell',
+        'modal-booking-title': 'Choose Your Platform',
+        'modal-booking-subtitle': 'Book your appointment online using your preferred platform:',
+        'modal-planity': 'Book on Planity',
+        'modal-treatwell': 'Book on Treatwell',
         'about-title': 'Isabelle Gitton',
         'about-subtitle': 'Manager & Nail Stylist/Technician',
         'about-text1': 'Passionate about the beauty of hands and feet, Isabelle welcomes you in a warm and professional setting. With cutting-edge expertise and attention to the smallest detail, every service is a unique experience.',
@@ -549,6 +557,52 @@ document.addEventListener('DOMContentLoaded', () => {
             item.addEventListener('mouseleave', () => {
                 item.classList.remove('is-highlighted');
                 creationsGrid.classList.remove('is-tinted');
+            });
+        });
+    }
+
+    // Booking Platform Choice Modal
+    const bookingModal = document.getElementById('booking-modal');
+    const openBookingModalBtn = document.getElementById('open-booking-modal');
+    const closeBookingModalBtn = bookingModal ? bookingModal.querySelector('.booking-modal-close') : null;
+    const modalTreatwellBtn = document.getElementById('modal-treatwell-btn');
+
+    if (bookingModal && openBookingModalBtn) {
+        const closeBookingModal = () => {
+            bookingModal.classList.remove('is-open');
+            bookingModal.setAttribute('aria-hidden', 'true');
+        };
+
+        openBookingModalBtn.addEventListener('click', () => {
+            bookingModal.classList.add('is-open');
+            bookingModal.setAttribute('aria-hidden', 'false');
+        });
+
+        if (closeBookingModalBtn) {
+            closeBookingModalBtn.addEventListener('click', closeBookingModal);
+        }
+
+        bookingModal.addEventListener('click', (e) => {
+            if (e.target === bookingModal) {
+                closeBookingModal();
+            }
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && bookingModal.classList.contains('is-open')) {
+                closeBookingModal();
+            }
+        });
+
+        bookingModal.querySelectorAll('a').forEach((link) => {
+            link.addEventListener('click', (e) => {
+                if (link === modalTreatwellBtn && window.wahanda && wahanda.openOnlineBookingWidget) {
+                    e.preventDefault();
+                    closeBookingModal();
+                    wahanda.openOnlineBookingWidget('https://widget.treatwell.fr/salon/554989/menu/');
+                    return;
+                }
+                closeBookingModal();
             });
         });
     }
