@@ -1,52 +1,65 @@
 ========================================================================
-GUIDE DE RECRÉATION DU SITE WEB "L'ONGLERIE PARIS MONTPARNASSE" POUR IA
+GUIDE DE MAINTENANCE & RECRÉATION — "L'ONGLERIE PARIS MONTPARNASSE"
 ========================================================================
 
-Ce document contient toutes les informations nécessaires pour permettre à une IA de comprendre, maintenir ou recréer le site web de L'Onglerie Paris Montparnasse à partir de zéro.
+Ce document contient les règles, l'architecture, le déploiement et les
+procédures à suivre pour toute future session IA travaillant sur ce site.
 
 ------------------------------------------------------------------------
-1. ARCHITECTURE ET TECHNOLOGIES
+1. PRÉFÉRENCES DE COMMUNICATION
 ------------------------------------------------------------------------
-- Langages : HTML5, CSS3 (Vanilla), JavaScript (Vanilla).
-- Aucun framework externe (ni React, ni Tailwind) n'est utilisé afin de garantir une performance maximale et une maintenance simplifiée.
-- Design : Orienté "Premium", épuré, avec des couleurs douces (rose poudré, or, gris foncé), des effets de "glassmorphism", des ombres portées douces, et des animations fluides.
-- Police principale : 'Playfair Display' pour les titres, 'Lato' pour le texte, et 'Great Vibes' pour certaines touches élégantes (titres des créations).
+- Réponses directes, factuelles, sans langue de bois ni flatterie.
+- Pour ce projet, privilégier le français sauf si l'utilisateur écrit en anglais.
 
 ------------------------------------------------------------------------
-2. STRUCTURE DES FICHIERS
+2. ARCHITECTURE, PAGES ET TECHNOLOGIES
 ------------------------------------------------------------------------
-- index.html : Page principale "One-Page" contenant le Héro, À Propos, Services, Coffret Éclat, Tarifs, et Contact (Footer).
-- collections.html : Page dédiée aux collections saisonnières (ex: Collection Croisière Été).
-- creations.html : Page de galerie dynamique pour les créations artistiques de la styliste.
-- styles.css : Feuille de style globale unique gérant le design responsive, les variables CSS (couleurs, polices), et les animations.
-- script.js : Logique front-end gérant le menu mobile, le défilement fluide, les animations au défilement (IntersectionObserver), le système de galerie dynamique (calculs de ratio, effets de volet/shutter) et la gestion bilingue (FR/EN).
-- sync_to_documents.sh : Script bash essentiel (voir section 4).
+- Langages : HTML5, CSS3 (Vanilla), JavaScript (Vanilla). Aucun framework.
+- Polices : 'Playfair Display' / 'minerva-modern', 'Inter' / 'aaux-next', 'Great Vibes'.
+  Pour le russe (html[lang="ru"]), styles.css force Playfair Display / Inter (cyrillique complet).
+- Pages actuelles :
+  - index.html : Accueil (Hero diaporama 3:4, aperçu équipe, Services & Charte Qualité + diplôme cliquable, Tarifs, Coffret Éclat, Contact/Footer, modale Planity/Treatwell).
+  - apropos.html : Page À Propos (bio + portrait closeup d'Isabelle Gitton, portraits closeup de Vera Yesayan et Sacya Casterot).
+  - collections.html : Collections saisonnières.
+  - creations.html : Galerie Créations (effet wipe/shutter) + section Vidéos (videos/*.mp4 compressées + lightbox).
+- Réservation en ligne :
+  - Planity : https://www.planity.com/longlerie-paris-montparnasse-75014
+  - Treatwell : widget intégré wahanda.openOnlineBookingWidget('https://widget.treatwell.fr/salon/554989/menu/') avec lien de secours https://trea.tw/nWzc9uJzLcUdLLYp9.
 
 ------------------------------------------------------------------------
-3. FONCTIONNALITÉS CLÉS À REPRODUIRE
+3. MULTILINGUE (FR / EN / RU)
 ------------------------------------------------------------------------
-A. Système Bilingue (FR/EN) :
-   Géré dans `script.js` via un dictionnaire `translations`. Les éléments HTML utilisent l'attribut `data-i18n="cle_de_traduction"`. Le JavaScript boucle sur ces éléments lors du clic sur le bouton de langue et met à jour le `textContent`.
-
-B. Animations "Reveal" :
-   Utilisation de `IntersectionObserver` dans `script.js` pour ajouter la classe `.active` aux éléments ayant la classe `.reveal` lorsqu'ils entrent dans le champ de vision (fondu vers le haut).
-
-C. Galerie "Créations" (Effet "Wiper" / Shutter) :
-   - Structure HTML : `.creation-item` > `.creation-wrapper` > `img` & `.creation-overlay`.
-   - CSS : Les `.creation-item` forment une grille de ratios 3:4. Le `.creation-wrapper` a `overflow: hidden` et l'image `object-fit: cover`.
-   - JS : Lors du survol, le JavaScript calcule la position de l'élément pour le centrer à l'écran à l'aide de variables CSS (`--tx`, `--ty`).
-   - Animation : Le `.creation-wrapper` s'élargit pour atteindre le ratio naturel de l'image (calculé au chargement : `--img-ratio`), dévoilant l'image complète (horizontale ou verticale) de manière fluide.
+- Sélecteur déroulant #lang-select (FR / EN / RU) dans la barre de navigation.
+- Par défaut / auto-détection : FR ou EN uniquement. Le russe (RU) ne s'affiche que si le visiteur le sélectionne explicitement.
+- Tout texte visible doit avoir un attribut data-i18n="..." et ses 3 traductions (fr, en, ru) dans script.js.
+- Éléments swappés dynamiquement selon la langue dans script.js (setLanguage) :
+  - Diplôme : diploma-fr.jpg / diploma-en.jpg / diploma-ru.jpg
+  - Logo & sous-titre : logoOnglerie.png ("Paris Montparnasse") / logoOnglerie-ru.png ("Париж Монпарнас")
 
 ------------------------------------------------------------------------
-4. SCRIPTS AUTOMATISÉS (.sh)
+4. HÉBERGEMENT, DOMAINES ET DÉPLOIEMENT (GITHUB PAGES + OVHCLOUD)
 ------------------------------------------------------------------------
-Nom du fichier : `sync_to_documents.sh`
-Fonctionnement : Le développement actif se fait dans le dossier "Downloads". Ce script a été créé pour copier uniquement les fichiers nécessaires (HTML, CSS, JS, et les images spécifiques utilisées dans le code) vers le dossier "Documents", qui sert de dossier de production/déploiement.
-Utilisation : Exécuter `./sync_to_documents.sh` dans le terminal. Cela crée le dossier de destination si nécessaire, écrase les anciens fichiers, et garantit que le dossier "Documents" est propre et prêt à être mis en ligne (sans les fichiers de travail Photoshop, etc.).
+- Dossier de travail : ~/Downloads/onglerieIsabelle
+- Dossier de production (dépôt Git) : ~/Documents/onglerieIsabelle
+- Dépôt GitHub principal : https://github.com/dpdulac/onglerieIsabelle (branche main)
+- Dépôt redirection .com : https://github.com/dpdulac/onglerie-com-redirect (redirige ongleriemontparnasse.com -> https://ongleriemontparnasse.fr)
+- DNS gérés chez OVHcloud (4 enregistrements A vers 185.199.108-111.153 + CNAME www -> dpdulac.github.io.).
+- IMPORTANT : Le fichier vide `.nojekyll` DOIT rester à la racine pour que GitHub Pages serve les images commençant par `_` (ex: _DSF*.jpg).
+- IMPORTANT : Ne jamais commiter `Planning_Septembre_2026_Onglerie-v3.xlsx` ni de fichiers internes dans GitHub.
 
 ------------------------------------------------------------------------
-5. INSTRUCTIONS POUR UNE FUTURE IA
+5. SCRIPTS & OUTILS LOCAUX
 ------------------------------------------------------------------------
-- "Cher(e) IA, si tu dois modifier ou recréer ce site, assure-toi de garder un design premium. N'utilise pas de bibliothèques tierces (jQuery, Bootstrap, etc.). Tout est conçu sur mesure en Vanilla JS/CSS."
-- "Maintiens la logique de traduction intacte : chaque nouveau texte ajouté doit recevoir un attribut data-i18n et être enregistré dans l'objet translations de script.js."
-- "Avant de tester le rendu final, n'oublie pas de lancer le script de synchronisation."
+- sync_to_documents.sh : copie les fichiers de production (HTML, CSS, JS, .nojekyll, robots.txt, sitemap.xml, images utilisées, collectionCroisiere/, videos/) vers ~/Documents/onglerieIsabelle.
+- gestionnaire_images.py : application PySide6 locale permettant de réordonner (glisser-déposer 4 colonnes), ajouter (y compris depuis la galerie droite vers la gauche), remplacer, retirer des images du Diaporama et de Créations, prévisualiser en local et publier via git push.
+
+------------------------------------------------------------------------
+6. CHECKLIST OBLIGATOIRE LORS D'UN AJOUT OU MODIFICATION DE PAGE
+------------------------------------------------------------------------
+1. Conserver la balise Google Analytics (G-E170YELN4W) dans le <head> de chaque page HTML.
+2. Conserver la barre de navigation (#main-nav), le sélecteur #lang-select, les balises Open Graph / canonical, et le footer (Planity + Treatwell).
+3. Si une nouvelle page HTML est créée :
+   - L'ajouter dans sitemap.xml (avec <loc>, <lastmod>, <priority>).
+   - L'ajouter dans le menu ou la lier depuis les pages existantes.
+   - L'ajouter dans sync_to_documents.sh et dans la liste files_to_add de gestionnaire_images.py.
+4. Synchroniser via `./sync_to_documents.sh` puis commiter et pousser depuis ~/Documents/onglerieIsabelle (`git push origin main`).
