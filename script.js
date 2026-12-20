@@ -177,7 +177,20 @@ const translations = {
         'creation-8': 'Harmonie Pastel',
         'creation-9': 'Éclat Subtil',
         'creation-10': 'Précision',
-        'creation-11': 'Art Deco'
+        'creation-11': 'Art Deco',
+        'creation-12': 'Éclat Satiné',
+        'creation-13': 'Touche Parisienne',
+        'creation-14': 'Reflet Doré',
+        'creation-15': 'Finesse & Éclat',
+        'creation-16': 'Nuance Nacrée',
+        'creation-17': 'Beauté Graphique',
+        'creation-18': 'Chic Intemporel',
+        'creation-19': 'Velours Rose',
+        'creation-20': 'Pureté Lumineuse',
+        'creation-21': 'Détail Couture',
+        'creation-22': 'Douceur d\'Automne',
+        'creation-23': 'Équilibre Parfait',
+        'creation-24': 'Signature Montparnasse'
     },
     en: {
         'nav-about': 'About Us',
@@ -356,7 +369,20 @@ const translations = {
         'creation-8': 'Pastel Harmony',
         'creation-9': 'Subtle Glow',
         'creation-10': 'Precision',
-        'creation-11': 'Art Deco'
+        'creation-11': 'Art Deco',
+        'creation-12': 'Satin Glow',
+        'creation-13': 'Parisian Touch',
+        'creation-14': 'Golden Reflection',
+        'creation-15': 'Finesse & Shine',
+        'creation-16': 'Pearlescent Shade',
+        'creation-17': 'Graphic Beauty',
+        'creation-18': 'Timeless Chic',
+        'creation-19': 'Rose Velvet',
+        'creation-20': 'Luminous Purity',
+        'creation-21': 'Couture Detail',
+        'creation-22': 'Autumn Softness',
+        'creation-23': 'Perfect Balance',
+        'creation-24': 'Montparnasse Signature'
     },
     ru: {
         'nav-about': 'О нас',
@@ -532,7 +558,20 @@ const translations = {
         'creation-8': 'Пастельная гармония',
         'creation-9': 'Тонкое сияние',
         'creation-10': 'Точность',
-        'creation-11': 'Ар-деко'
+        'creation-11': 'Ар-деко',
+        'creation-12': 'Атласное сияние',
+        'creation-13': 'Парижский штрих',
+        'creation-14': 'Золотое отражение',
+        'creation-15': 'Изящество и блеск',
+        'creation-16': 'Жемчужный оттенок',
+        'creation-17': 'Графичная красота',
+        'creation-18': 'Вечный шик',
+        'creation-19': 'Розовый бархат',
+        'creation-20': 'Сияющая чистота',
+        'creation-21': 'Деталь от кутюр',
+        'creation-22': 'Осенняя нежность',
+        'creation-23': 'Идеальный баланс',
+        'creation-24': 'Почерк Монпарнаса'
     }
 };
 
