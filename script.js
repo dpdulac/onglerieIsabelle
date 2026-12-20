@@ -582,9 +582,11 @@ const savedLang = localStorage.getItem('lang');
 if (savedLang) {
     currentLang = savedLang;
 } else {
-    // Detect browser language (if not french, default to english)
-    const browserLang = navigator.language || navigator.userLanguage;
-    if (browserLang && !browserLang.toLowerCase().startsWith('fr')) {
+    // Detect browser language (Russian -> ru, French -> fr, others -> en)
+    const browserLang = (navigator.language || navigator.userLanguage || '').toLowerCase();
+    if (browserLang.startsWith('ru')) {
+        currentLang = 'ru';
+    } else if (browserLang && !browserLang.startsWith('fr')) {
         currentLang = 'en';
     }
 }

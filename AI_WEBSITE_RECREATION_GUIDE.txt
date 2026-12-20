@@ -30,7 +30,7 @@ procédures à suivre pour toute future session IA travaillant sur ce site.
 3. MULTILINGUE (FR / EN / RU)
 ------------------------------------------------------------------------
 - Sélecteur déroulant #lang-select (FR / EN / RU) dans la barre de navigation.
-- Par défaut / auto-détection : FR ou EN uniquement. Le russe (RU) ne s'affiche que si le visiteur le sélectionne explicitement.
+- Par défaut / auto-détection : FR, RU (si navigateur en russe) ou EN pour les autres langues. Le visiteur peut toujours changer via #lang-select.
 - Tout texte visible doit avoir un attribut data-i18n="..." et ses 3 traductions (fr, en, ru) dans script.js.
 - Éléments swappés dynamiquement selon la langue dans script.js (setLanguage) :
   - Diplôme : diploma-fr.jpg / diploma-en.jpg / diploma-ru.jpg
