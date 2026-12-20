@@ -167,7 +167,17 @@ const translations = {
         'video-7': 'Effet Cat Eye',
         'video-8': 'Pose Capsules',
         'video-9': 'Inspiration Art Déco',
-
+        'creation-1': 'Élégance Naturelle',
+        'creation-2': 'Douceur Poudrée',
+        'creation-3': 'Ligne Épurée',
+        'creation-4': 'Pause Bleutée',
+        'creation-5': 'Océan Profond',
+        'creation-6': 'Style Audacieux',
+        'creation-7': 'Art Abstrait',
+        'creation-8': 'Harmonie Pastel',
+        'creation-9': 'Éclat Subtil',
+        'creation-10': 'Précision',
+        'creation-11': 'Art Deco'
     },
     en: {
         'nav-about': 'About Us',
@@ -335,7 +345,18 @@ const translations = {
         'video-6': 'Glitter Water',
         'video-7': 'Cat Eye Effect',
         'video-8': 'Nail Tips',
-        'video-9': 'Art Deco Inspiration'
+        'video-9': 'Art Deco Inspiration',
+        'creation-1': 'Natural Elegance',
+        'creation-2': 'Powdery Softness',
+        'creation-3': 'Clean Lines',
+        'creation-4': 'Blue Break',
+        'creation-5': 'Deep Ocean',
+        'creation-6': 'Bold Style',
+        'creation-7': 'Abstract Art',
+        'creation-8': 'Pastel Harmony',
+        'creation-9': 'Subtle Glow',
+        'creation-10': 'Precision',
+        'creation-11': 'Art Deco'
     },
     ru: {
         'nav-about': 'О нас',
